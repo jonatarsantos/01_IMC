@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2049, #081f44);
+    color: white;
+    margin: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #111827;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, button {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background: #c2052e;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #470306;
+}
+
+.sexo {
+    display: flex;
+    gap: 15px;
+}
+
+ul {
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #1f2937;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
+
+/* CORES POR IMC */
+.abaixo { border-left: 6px solid #3b82f6; }
+.normal { border-left: 6px solid #22c55e; }
+.sobrepeso { border-left: 6px solid #facc15; }
+.obesidade1 { border-left: 6px solid #fb923c; }
+.obesidade2 { border-left: 6px solid #ef4444; }
+.obesidade3 { border-left: 6px solid #7f1d1d; }

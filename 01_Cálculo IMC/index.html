@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto IMC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cadastro de Pessoas - IMC</h1>
+
+        <form id="formPessoa">
+            <input type="text" id="nome" placeholder="Nome" required>
+
+            <div class="sexo">
+                <label>
+                    <input type="radio" name="sexo" value="Masculino" required> Masculino
+                </label>
+                <label>
+                    <input type="radio" name="sexo" value="Feminino"> Feminino
+                </label>
+            </div>
+
+            <input type="date" id="dataNascimento" required>
+            <input type="number" id="peso" placeholder="Peso (kg)" step="0.1" required>
+            <input type="number" id="altura" placeholder="Altura (m)" step="0.01" required>
+
+            <button type="submit">Adicionar</button>
+        </form>
+
+        <ul id="listaPessoas"></ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
